@@ -1,0 +1,8 @@
+# Visual Studio cache
+.vs/
+*.db
+*.lock
+
+# Build / temp
+bin/
+obj/
